@@ -15,6 +15,10 @@ h1 { margin: 0; font-size: 25px; font-weight: 650; letter-spacing: -.025em; }
 .download strong { display: block; font-size: 25px; font-weight: 550; letter-spacing: -.025em; }
 .download:hover { background: #303030; }
 .preview { grid-column: 2; grid-row: 1 / 4; margin: 0; width: 100%; min-width: 0; }
+.gallery-toggle { margin: 0 auto 10px; padding: 4px 12px; min-height: 32px; border: 1px solid #505357; border-radius: 8px; background: white; color: #252729; font: inherit; font-size: 14px; cursor: pointer; }
+.gallery-toggle:not([hidden]) { display: block; }
+.gallery-toggle:focus-visible { outline: 3px solid #252729; outline-offset: 3px; }
+.gallery-toggle:hover { background: #f2f2f2; }
 .slides { display: flex; align-items: center; background: white; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; border: 6px solid #27282a; border-radius: 44px; box-shadow: 0 0 0 2px #737578, 0 20px 55px #25272920; }
 .slides:focus-visible { outline: 3px solid #252729; outline-offset: 6px; }
 .screen { display: block; flex: 0 0 100%; min-width: 0; width: 100%; height: auto; scroll-snap-align: start; scroll-snap-stop: always; }
@@ -51,4 +55,5 @@ h1 { margin: 0; font-size: 25px; font-weight: 650; letter-spacing: -.025em; }
   .document-header { padding-bottom: 28px; flex-wrap: wrap; }
 }
 @media (prefers-reduced-motion: no-preference) { .download { transition: background .15s; } }
+@media (prefers-reduced-motion: reduce) { .gallery-toggle:not([hidden]) { display: none; } }
 @media (forced-colors: active) { .download, .document-main, .screen { border: 2px solid CanvasText; } }
